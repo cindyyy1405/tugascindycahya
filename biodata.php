@@ -246,5 +246,10 @@ $profesi_10_thn = "Dokter Spesialis Anak";
 
     <marquee><?= $motto ?></marquee>
 </div>
+    <center> 
+    <a href="jadwal.php">📘 Lihat Jadwal Pelajaran dan Jadwal Piket </div>
+    <i class="fa-solid fa-calendar"></i> </a>
+</center>
 </body>
+
 </html>
